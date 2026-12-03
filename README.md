@@ -107,6 +107,8 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
   - REQUIRE PULL REQUEST;
 
   - REQUIRE CHECKS APENAS DO ESLINT E PRETTIER
+
+- MUDAR O REPOSITÓRIO PARA PÚBLICO
   
 - ***PROMPT 03:*** "Remova o commit com os erros, mas não faça o merge ainda"
 
