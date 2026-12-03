@@ -96,17 +96,17 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
   
 - ***PROMPT 02:*** "Abra um pull request com um erro do ESLint e outro do Prettier"
 
-- NA PÁGINA DO PROJETO NO GITHUB: CRIAR RULESET PARA A BRANCH MAIN
+- NA PÁGINA DO PROJETO NO GITHUB, CRIAR RULESET PARA A BRANCH MAIN:
 
-- STATUS ATIVO
+  - STATUS ATIVO;
 
-- PROIBIR DELETE
+  - PROIBIR DELETE;
 
-- PROIBIR PUSH FORCE
+  - PROIBIR PUSH FORCE;
 
-- REQUIRE PULL REQUEST
+  - REQUIRE PULL REQUEST;
 
-- REQUIRE CHECKS APENAS DO ESLINT E PRETTIER
+  - REQUIRE CHECKS APENAS DO ESLINT E PRETTIER
   
 - ***PROMPT 03:*** "Remova o commit com os erros, mas não faça o merge ainda"
 
