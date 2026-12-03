@@ -92,4 +92,24 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 ### [08 - Adiciona workflow de linting com ESLint e Prettier](https://github.com/petersonvdf/clone-tabnews-ia/commit/dcb8ad882605b488631b45732c7b8eee168a13ba)
 
+- ***PROMPT 01:*** "Crie um workflow do GitHub Actions que rode as verificações do ESLint e Prettier nos pull requests. Use as versões mais recentes das actions"
+  
+- ***PROMPT 02:*** "Abra um pull request com um erro do ESLint e outro do Prettier"
+
+- NA PÁGINA DO PROJETO NO GITHUB: CRIAR RULESET PARA A BRANCH MAIN
+
+- STATUS ATIVO
+
+- PROIBIR DELETE
+
+- PROIBIR PUSH FORCE
+
+- REQUIRE PULL REQUEST
+
+- REQUIRE CHECKS APENAS DO ESLINT E PRETTIER
+  
+- ***PROMPT 03:*** "Remova o commit com os erros, mas não faça o merge ainda"
+
+- APROVAR O MERGE DO PULL REQUEST PELA PÁGINA DO GITHUB
+
 ### [09 - Merge pull request #1 from petersonvdf/ci/linting](https://github.com/petersonvdf/clone-tabnews-ia/pull/1)
