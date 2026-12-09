@@ -4,7 +4,7 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 ## AÇÕES, COMMITS E PROMPTS
 
-### [01 - Initial commit](https://github.com/petersonvdf/clone-tabnews-ia/commit/c4ef9b8fda87616da8510f03cbf1af9299061e3f)
+### [001 - Initial commit](https://github.com/petersonvdf/clone-tabnews-ia/commit/c4ef9b8fda87616da8510f03cbf1af9299061e3f)
 
 - CRIAR UMA CONTA NO GITHUB
 
@@ -20,7 +20,7 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - INSTALAR E ACESSAR O "Claude"
 
-### [02 - Migra página de nomes para Next.js 16.2.12](https://github.com/petersonvdf/clone-tabnews-ia/commit/691978e1a4cb1108ab6ca0bd0e9cafa9ab8fc8e3)
+### [002 - Migra página de nomes para Next.js 16.2.12](https://github.com/petersonvdf/clone-tabnews-ia/commit/691978e1a4cb1108ab6ca0bd0e9cafa9ab8fc8e3)
 
 - ***PROMPT 01:*** "Crie um site simples usando HTML, com a página inicial contendo apenas a seguinte lista de nomes, centralizada, com fonte grande e em maiúsculo: FILIPE, RENATA, OLIVER, LILY, e MIKI."
 
@@ -36,7 +36,7 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - IMPORTAR E REALIZAR O DEPLOY DO PROJETO
 
-### [03 - Adiciona instruções para agentes de IA](https://github.com/petersonvdf/clone-tabnews-ia/commit/dbd3a9b679ad5fb03830ca514a0c94cca4119b3b)
+### [003 - Adiciona instruções para agentes de IA](https://github.com/petersonvdf/clone-tabnews-ia/commit/dbd3a9b679ad5fb03830ca514a0c94cca4119b3b)
 
 - ***PROMPT 01:*** "Que projeto é esse que estamos construindo?"
 
@@ -48,7 +48,7 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - ***PROMPT 05:*** "Envie essas alterações para a branch principal do repositório remoto no GitHub"
 
-### [04 - Cria página "Em Construção" com confete e total de conteúdos](https://github.com/petersonvdf/clone-tabnews-ia/commit/5068ea5e5b55ad5130910f901caaa2045064b9c2)
+### [004 - Cria página "Em Construção" com confete e total de conteúdos](https://github.com/petersonvdf/clone-tabnews-ia/commit/5068ea5e5b55ad5130910f901caaa2045064b9c2)
 
 - ***PROMPT 01:*** "Substitua a página inicial por uma página "Em Construção" com a frase: "Estamos neste exato momento reconstruindo o TabNews', um lugar na internet para quem trabalha com tecnologia e precisa consumir conteúdos com valor concreto". Embaixo dela, mostre o total de conteúdos publicados no TabNews, lido da API pública a cada acesso, e coloque um link para o site oficial. Ao carregar, a página deve disparar uma animação de confete com a biblioteca react-confetti."
 
@@ -58,7 +58,7 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - ***PROMPT 04:*** "Meça a performance da nossa página inicial no navegador, da forma que um visitante veria ela."
 
-### [05 - Adiciona skill vercel-react-best-practices para agentes de IA](https://github.com/petersonvdf/clone-tabnews-ia/commit/6683a43e4641d8630a7c6a66dd5bdea9ab2cfcef)
+### [005 - Adiciona skill vercel-react-best-practices para agentes de IA](https://github.com/petersonvdf/clone-tabnews-ia/commit/6683a43e4641d8630a7c6a66dd5bdea9ab2cfcef)
 
 - ACESSAR O DIRETÓRIO DE SKILLS: "skills.sh"
 
@@ -74,7 +74,7 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - ***PROMPT 04:*** "Inclua a pasta .claude/ também"
 
-### [06 - Configura ESLint e Prettier](https://github.com/petersonvdf/clone-tabnews-ia/commit/0e31bcb7377a3e9b93b4c483021923307c7da176)
+### [006 - Configura ESLint e Prettier](https://github.com/petersonvdf/clone-tabnews-ia/commit/0e31bcb7377a3e9b93b4c483021923307c7da176)
 
 - ***PROMPT 01:*** "Configure o ESLint neste projeto seguindo a documentação oficial do Next.js. Ainda não corrija os erros."
 
@@ -84,13 +84,15 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - ***PROMPT 04:*** "Faça o commit e o push na main"
 
-### [07 - Configura hook de pre-commit com Husky e lint-staged](https://github.com/petersonvdf/clone-tabnews-ia/commit/47fa58544597b7dba40e6040fc6df834f26e5ad4)
+### [007 - Configura hook de pre-commit com Husky e lint-staged](https://github.com/petersonvdf/clone-tabnews-ia/commit/47fa58544597b7dba40e6040fc6df834f26e5ad4)
 
 - ***PROMPT 01:*** "Configure um hook de pre-commit com o Husky e o lint-staged, que rode o ESLint e o Prettier. Siga a documentação oficial da versão instalada. No fim, teste num clone temporário casos de erro e de sucesso na formatação e no lint, e me mostre o resultado."
 
 - ***PROMPT 02:*** "Faça o commit e push na main"
 
-### [08 - Adiciona workflow de linting com ESLint e Prettier](https://github.com/petersonvdf/clone-tabnews-ia/commit/dcb8ad882605b488631b45732c7b8eee168a13ba)
+### [008 - Adiciona workflow de linting com ESLint e Prettier](https://github.com/petersonvdf/clone-tabnews-ia/commit/dcb8ad882605b488631b45732c7b8eee168a13ba)
+
+### [009 - Merge pull request #1 from petersonvdf/ci/linting](https://github.com/petersonvdf/clone-tabnews-ia/pull/1)
 
 - ***PROMPT 01:*** "Crie um workflow do GitHub Actions que rode as verificações do ESLint e Prettier nos pull requests. Use as versões mais recentes das actions"
   
@@ -114,4 +116,30 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - APROVAR O MERGE DO PULL REQUEST PELA PÁGINA DO GITHUB
 
-### [09 - Merge pull request #1 from petersonvdf/ci/linting](https://github.com/petersonvdf/clone-tabnews-ia/pull/1)
+### [010 - Configura Vitest com testes de integração das páginas](https://github.com/petersonvdf/clone-tabnews-ia/commit/bc74763ba32eaef45362026bf2b7a68e11a96c58)
+
+### [011 - Adiciona workflow de testes com Vitest](https://github.com/petersonvdf/clone-tabnews-ia/commit/52d36d6c5e50a9e8b58ab4f34335c4a0b42d68c7)
+
+### [012 - Quebra a home de propósito para testar o CI](https://github.com/petersonvdf/clone-tabnews-ia/commit/1773a075b201843c10ea0c5ab705b23101d86ff8)
+
+### [013 - Verifica o título da home no h1 em vez de no HTML inteiro](https://github.com/petersonvdf/clone-tabnews-ia/commit/ed8e8d6e70b1a6cfdd45db8b0fa14c30b02f8305)
+
+### [014 - Reverte a quebra proposital da home](https://github.com/petersonvdf/clone-tabnews-ia/commit/75cb0bb230ef231166448b5bddaf9f1f5493a8bb)
+
+### [015 - Merge pull request #3 from petersonvdf/ci/testes](https://github.com/petersonvdf/clone-tabnews-ia/commit/c11ce8e9ad57540f3445ecfbaee54d243470fab8)
+
+- ***PROMPT 01:*** "Volte para a main e apague a branch antiga"
+  
+- ***PROMPT 02:*** "Sim, apaga no remoto também"
+
+- ***PROMPT 03:*** "Configure o Vitest com um comando que faça o build e verifique que a home retorna 200 e mostra "Em construção" e que um endereço que não existe retorna 404. No fim, o comando deve desligar o servidor."
+
+- ***PROMPT 04:*** "Coloque o npm test no CI, depois abra um PR com a home quebrada de propósito e acompanhe os checks"
+
+- NA PÁGINA DE CONFIGURAÇÕES DO PROJETO NO GITHUB, ALTERAR A RULESET CRIADA ANTERIORMENTE:
+
+  - ADICIONAR REQUIRE CHECK DO VITEST
+
+- ***PROMPT 05:*** "Remova os erros, mas não faça o merge ainda"
+
+- ***PROMPT 06:*** "Faça o merge e volte para a main"
