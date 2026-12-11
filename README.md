@@ -143,3 +143,19 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 - ***PROMPT 05:*** "Remova os erros, mas não faça o merge ainda"
 
 - ***PROMPT 06:*** "Faça o merge e volte para a main"
+
+### [016 - ]()
+
+- ***PROMPT 01:*** "Instale o Postgres 19.0 para o banco local, rodando no Docker, com as credenciais num .env.development."
+
+- ***PROMPT 02:*** "Crie a rota /api/v1/status, que deve retornar a data e a hora atual, e também a versão, o máximo de conexões e as conexões abertas do banco de dados. Toda rota precisa de um teste E2E, que acessa o servidor e o banco de verdade. Registre essa regra no AGENTS.md."
+
+- ***PROMPT 03:*** "Adicione o plugin do Vitest ao ESLint"
+
+- ***PROMPT 04:*** "Abra um PR com a rota retornando a versão errada do banco de propósito, e com um teste novo sem expect, e acompanhe os checks."
+
+- ***PROMPT 05:*** "Reverta as quebras e acompanhe os checks até ficarem verdes"
+
+- ACESSE A NOVA ROTA NO AMBIENTE DE HOMOLOGAÇÃO DA VERCEL
+
+- CONFIRA O NAVEGADOR EXIBINDO ERRO 500
