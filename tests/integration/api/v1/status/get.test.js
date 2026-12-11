@@ -16,8 +16,4 @@ describe("GET /api/v1/status", () => {
     expect(corpo.dependencies.database.max_connections).toBe(100);
     expect(corpo.dependencies.database.opened_connections).toBe(1);
   });
-
-  test("responde sem erro", async () => {
-    await fetch(`${enderecoBase}/api/v1/status`);
-  });
 });
