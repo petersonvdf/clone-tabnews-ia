@@ -26,6 +26,10 @@ async function aguardarServidor(servidor) {
 }
 
 export default async function setup(project) {
+  // O `next start` roda em modo de produção e não carrega o .env.development
+  // sozinho; as variáveis carregadas aqui são herdadas pelo servidor.
+  process.loadEnvFile(".env.development");
+
   const servidor = spawn("npx", ["next", "start", "--port", String(PORTA)], {
     stdio: "inherit",
     detached: true,
