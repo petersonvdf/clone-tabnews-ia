@@ -144,7 +144,21 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - ***PROMPT 06:*** "Faça o merge e volte para a main"
 
-### [016 - ]()
+### [016 - Adiciona Postgres local e a rota /api/v1/status](https://github.com/petersonvdf/clone-tabnews-ia/commit/4ab63ceb7264f57f935abac0a992f0fec94bcbbc)
+
+### [017 - Adiciona o plugin do Vitest ao ESLint](https://github.com/petersonvdf/clone-tabnews-ia/commit/a5492581e5ace48348f2b22aef7ff0c1c74195ff)
+
+### [018 - Quebra a versão do banco na rota de status de propósito para testar o CI](https://github.com/petersonvdf/clone-tabnews-ia/commit/5ef64ab5306a94bce41e46dd1848b5b0bc4562de)
+
+### [019 - Adiciona teste sem expect de propósito para testar o CI](https://github.com/petersonvdf/clone-tabnews-ia/commit/7eef56603b023a31dcb8ba87aa6975df1e7c91d5)
+
+### [020 - Reverte o teste sem expect proposital](https://github.com/petersonvdf/clone-tabnews-ia/commit/a0546f73e9971b84bd562fc16d750359b3706dcd)
+
+### [021 - Reverte a quebra proposital da versão do banco na rota de status](https://github.com/petersonvdf/clone-tabnews-ia/commit/975795b5fcab6f13d9bb1e5c32d542dc703a3a89)
+
+### [022 - Usa a DATABASE_URL com SSL quando ela existir](https://github.com/petersonvdf/clone-tabnews-ia/commit/f546cb62c308cedf8aa67628fba4248a97255633)
+
+### [023 - Merge pull request #4 from petersonvdf/feat/status](https://github.com/petersonvdf/clone-tabnews-ia/commit/1d261993d456810048baa58b1e10281ce8a33cfb)
 
 - ***PROMPT 01:*** "Instale o Postgres 19.0 para o banco local, rodando no Docker, com as credenciais num .env.development."
 
@@ -158,4 +172,26 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 
 - ACESSE A NOVA ROTA NO AMBIENTE DE HOMOLOGAÇÃO DA VERCEL
 
-- CONFIRA O NAVEGADOR EXIBINDO ERRO 500
+  - CONFIRA O NAVEGADOR EXIBINDO ERRO 500
+
+- CRIAR UMA CONTA EM "neon.com"
+
+  - CRIAR UM PROJETO CHAMADO "clone-tabnews-ia-preview"
+
+  - ALTERAR A REGION PARA "AWS US EAST 1 (N. VIRGINIA)"
+
+  - ALTERAR A VERSÃO DO BANCO POSTGRES PARA "19"
+
+  - COPIAR A DATABASE_URL SEM POOL DE CONEXÃO QUE FOI INFORMADA
+
+- CRIAR A VARIÁVEL DE AMBIENTE NA VERCEL COM O TIPO SECRET PARA O AMBIENTE DE PREVIEW
+
+- ***PROMPT 01:*** "Cadastrei na Vercel a DATABASE_URL de um banco Postgres do Neon para o Preview. Quando ela existir, prefira ela em vez das credenciais separadas, e adicione suporte a SSL. Faça o commit e o push e quando o deploy terminar me devolva o link da rota /api/v1/status do preview"
+
+- FAZER O MESMO PARA PRODUCTION
+
+- ***PROMPT 02:*** "funcionou, retornou a versão do Postgres. Já cadastrei também a variável para o banco de produção. Faça o merge e teste a rota /api/v1/status no domínio de produção"
+
+- ***PROMPT 03:*** "volta pra main e atualiza"
+
+- ***PROMPT 04:*** "pode apagar a branch local e remota"
