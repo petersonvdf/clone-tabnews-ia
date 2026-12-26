@@ -11,6 +11,7 @@ Repositório: https://github.com/petersonvdf/clone-tabnews-ia
 - Next.js com App Router (diretório `app/`)
 - React
 - JavaScript (sem TypeScript)
+- Node.js 26, fixado no `engines` do `package.json` (usado pelo CI) e no `.nvmrc` (usado pelo nvm)
 - PostgreSQL 19.0 rodando no Docker (`infra/compose.yaml`), acessado com o `pg` (`infra/database.js`)
 
 As versões exatas das dependências estão no `package.json`.
