@@ -195,3 +195,25 @@ Implementação do https://tabnews.com.br para o https://curso.dev utilizando ag
 - ***PROMPT 03:*** "volta pra main e atualiza"
 
 - ***PROMPT 04:*** "pode apagar a branch local e remota"
+
+### [024 - Adiciona o GitHub Flow às instruções do AGENTS.md](https://github.com/petersonvdf/clone-tabnews-ia/commit/864e65a396defe7dc8e71aa941c4a147fd48ec5a)
+
+### [025 - Merge pull request #5 from petersonvdf/docs/github-flow](https://github.com/petersonvdf/clone-tabnews-ia/commit/e97f9b402c8fba68f00e408d8534a69e2d42a5aa)
+
+- ***PROMPT 01:*** "Coloque no AGENTS.md uma regra para seguir o GitHub Flow, sempre partindo da main atualizada, e para apagar a branch local e a remota depois do merge. Depois, abra o PR e faça o merge."
+
+### [026 - Fixa o Node.js na versão 26](https://github.com/petersonvdf/clone-tabnews-ia/commit/fe67f6cdc6dbe6575d043d75ae844d1e89df0f5f)
+
+### [027 - Merge pull request #6 from petersonvdf/chore/node-26](https://github.com/petersonvdf/clone-tabnews-ia/commit/d142985da131282d20eeb990f26056c30ea9fb60)
+
+- ***PROMPT 02:*** "Fixe o Node.js na versão 26 no package.json, e aponte o CI para essa informação. Coloque essa versão no arquivo de configuração do nvm, e faça ele usar ela por padrão. Depois, abra o PR e faça o merge."
+
+### [028 - Adiciona regras recomendadas ao ESLint e bloqueia mocks nos testes](https://github.com/petersonvdf/clone-tabnews-ia/commit/5c99671464495dedcd886724969eef204a031d64)
+
+### [029 - Adiciona erros propositais para validar o CI](https://github.com/petersonvdf/clone-tabnews-ia/commit/0035a24f8f3383c58ff01e882e554a89366213d0)
+
+### [030 - Remove os erros propositais](https://github.com/petersonvdf/clone-tabnews-ia/commit/565e9d08d9587489d76f388ff4279e691e08f4cf)
+
+### [031 - Merge pull request #7 from petersonvdf/chore/eslint-recomendado](https://github.com/petersonvdf/clone-tabnews-ia/commit/ef22cf4e0fe1c7e6f7d266e99e1f417508141bf5)
+
+- ***PROMPT 03:*** "Adicione as regras recomendadas do Javascript ao ESLint, seguindo a documentação oficial da versão instalada. Faça o ESLint bloquear mocks nos testes, conforme a regra do AGENTS.md, usando o plugin do Vitest. Ative também o expect.requireAssertions no Vitest. Abra o PR com uma variável não usada, um mock e um teste com um expect que nunca é executado. Se os checks travarem o CI como deveriam, remova os erros e faça o merge."
