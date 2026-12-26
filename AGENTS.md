@@ -30,6 +30,15 @@ As versões exatas das dependências estão no `package.json`.
 - Textos da interface e mensagens de commit em português.
 - As credenciais do banco local ficam no `.env.development`.
 
+## Fluxo de trabalho
+
+Siga o [GitHub Flow](https://docs.github.com/pt/get-started/using-github/github-flow):
+
+1. Atualize a `main` antes de começar (`git switch main && git pull`) e crie a branch a partir dela. Nunca faça commit direto na `main`.
+2. Faça os commits na branch, envie para o GitHub e abra um PR para a `main`.
+3. Faça o merge só depois que o CI passar.
+4. Depois do merge, apague a branch local e a remota e atualize a `main` local.
+
 ## Testes
 
 - Toda rota (páginas e endpoints da API) precisa de um teste E2E, que faz requisições ao servidor de verdade (`next start`, iniciado em `tests/global-setup.mjs`), que por sua vez acessa o banco de dados de verdade. Não use mocks do servidor nem do banco.
